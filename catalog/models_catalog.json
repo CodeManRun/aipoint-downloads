@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "format": 1,
   "default_provider": "gpt",
   "providers": [
@@ -166,7 +166,7 @@
           "display_name": "Claude Opus 5.5",
           "page": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
           "context_window": 1000000,
-          "claude_code_tier": "opus",
+          "claude_model_tier": "opus",
           "knowledge_cutoff": "June 2026",
           "request": {
             "anthropic_messages": {
@@ -233,7 +233,7 @@
           "display_name": "Claude Sonnet 5.5",
           "page": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
           "context_window": 1000000,
-          "claude_code_tier": "sonnet",
+          "claude_model_tier": "sonnet",
           "knowledge_cutoff": "June 2026",
           "request": {
             "anthropic_messages": {
@@ -268,7 +268,7 @@
           "display_name": "Claude Haiku 5.5",
           "page": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
           "context_window": 1000000,
-          "claude_code_tier": "haiku",
+          "claude_model_tier": "haiku",
           "knowledge_cutoff": "June 2026",
           "request": {
             "anthropic_messages": {
