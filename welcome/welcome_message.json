@@ -1,0 +1,8 @@
+{
+  "kind": "welcome_message",
+  "version": 1,
+  "format": 1,
+  "texts": {
+    "en": "Hello, {name}! I'm {assistant}, your assistant in SI Point.\n\nHere is what I can do for you today:\n\n- **Chat** with the AI model of the provider you connected.\n- **Files and pictures**: attach them or paste a picture, and I'll work with them.\n- **History by days**, with a search through everything we said.\n- **Profiles**: one for each person on this computer, and each can be locked with its own password.\n- **Your computers**: your profile stays in step on every computer you sign in on.\n\nLearn more: [what SI Point can do](https://sipoint.run/en/product/) · [support](https://sipoint.run/en/support/)"
+  }
+}
