@@ -1,5 +1,6 @@
 {
-  "version": 8,
+  "kind": "models_catalog",
+  "version": 9,
   "format": 1,
   "default_provider": "gpt",
   "providers": [
